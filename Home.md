@@ -1,6 +1,6 @@
 Welcome to the Share-Your-Neighborhood wiki!
 
-## 동네공유서비스
+## 동네 공유 서비스
 
 - 매일 지나다니는 우리 동네
   - 여행? 멀리 안가도 됩니다
